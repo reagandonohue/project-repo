@@ -7,10 +7,10 @@
 
 ## Project
 
-- **App:** _(one sentence: what it does and for whom, e.g. "A sales and inventory tracker for a small coffee shop")_
-- **Stack:** _(e.g. Python 3.12, Streamlit, SQLite, pandas)_
-- **How to run it:** _(e.g. `streamlit run app.py`)_
-- **How to test it:** _(e.g. `pytest`)_
+- **App:** A ticket price alert tracker that notifies fans when resale tickets for live shows and football games drop below a price they set
+- **Stack:** Python, Streamlit, SQLite, pandas, pytest (proposed, not yet tested)
+- **How to run it:** `streamlit run app.py` (will work once the app is built)
+- **How to test it:** `pytest` (will work once tests are written)
 - **Plan:** `docs/PLAN.md`. **Project history:** `DEVBOOK.md`. **Bugs:** `BUGLOG.md`.
 
 ## The Rules (follow every one, on every change)

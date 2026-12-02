@@ -34,11 +34,11 @@ the app without asking you.
 
 ## Entries
 
-### 2026-01-20: Project set up
+### 2026-12-01: Project set up
 - **What changed:** Created the repo with AGENTS.md, PLAN.md, DEVBOOK.md and BUGLOG.md.
 - **Why:** So that every change from here on has a plan, a check and a record.
 - **Definition of Done and evidence:**
-  - [x] All four files exist in the repo (`ls` shows them)
+  - [x] Seen in the Github file list
 - **Files touched:** AGENTS.md, docs/PLAN.md, DEVBOOK.md, BUGLOG.md
-- **Not confirmed / known limits:** none
-- **Reviewer verdict:** Approved
+- **Not confirmed / known limits:** App not built yet; run and test commands not tried.
+- **Reviewer verdict:** not reviewed
